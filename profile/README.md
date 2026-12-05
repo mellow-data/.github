@@ -1,6 +1,6 @@
 # Mellow Data
 
-Mellow Data is run by one person, Omar Chakib, from Egypt.
+Mellow Data is run by one person, Seris, from Egypt.
 
 There is nothing for sale right now.
 
