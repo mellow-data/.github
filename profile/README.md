@@ -1,12 +1,12 @@
 # Mellow Data
 
-Public-record portals and browser-local industrial audit tools.
+Agency PDFs turned into searchable portals, with the official source on every row.
 
-Searchable US government public-record portals (EPA SRF municipal water funding, 10-state DOT Approved Products Lists) and browser-local Class I rail demurrage audit software. Every record links directly to its official agency source.
+Mellow Data turns long state agency filings into searchable web portals and local tools for US industrial and commercial teams. The EPA SRF portal tracks municipal water funding projects across 10 states. The DOT Approved Products List tracker covers 10 state DOTs, with expiry dates and Buy America flags. RailAudit checks Class I railroad demurrage charges in your browser, so your files never leave your machine. Every record links to the official agency source. Business and municipal records only.
 
-- EPA SRF water funding portal: https://mellowdata.net/srf
-- DOT Approved Products Lists (QPL): https://mellowdata.net/qpl
-- RailAudit, rail demurrage audit: https://mellowdata.net/railaudit
+- EPA SRF water funding portal: https://mellowdata.net/srf/
+- DOT Approved Products Lists (QPL): https://mellowdata.net/qpl/
+- RailAudit, rail demurrage audit: https://mellowdata.net/railaudit/
 
 Website: https://mellowdata.net
 Contact: hello@mellowdata.net
